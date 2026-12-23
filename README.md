@@ -194,3 +194,5 @@ By using detailed and well-crafted prompts, text-to-Video generation models can 
 ## **Result:**
 
 Thus, the experiment on **Exploration of Prompting Techniques for Video Generation** was successfully performed by creating basic, detailed, style-based, and refined prompts. An AI video generation tool was used to generate a video, and its output was compared with the original reference video.
+
+https://drive.google.com/file/d/1STPW3xcQDauDhvx17XjZfdZjcog2W4iy/view?usp=sharing
